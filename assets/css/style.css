@@ -136,3 +136,22 @@ a{color:inherit}
 .real-battery-products small { margin:0 4px 4px; opacity:.7; }
 @media (max-width:900px) { .real-battery-products { flex-wrap:wrap; } .real-battery-products .hero-product-card { flex:1 1 30%; } }
 @media (max-width:650px) { .real-battery-products .hero-product-card { flex:1 1 100%; } .real-battery-products .hero-product-card.featured { transform:none; } }
+
+/* MOBILE VIEW FIX */
+@media (max-width:768px){
+  html,body{overflow-x:hidden!important}
+  img{max-width:100%;height:auto}
+  .phone,.call-btn{white-space:nowrap!important;font-size:12px!important;padding:9px 10px!important}
+  .nav,.navbar,.header-inner{gap:8px!important}
+  .navlinks,.nav-links{gap:10px!important}
+  h1{font-size:clamp(30px,8vw,42px)!important;line-height:1.12!important}
+  h2{font-size:clamp(23px,6vw,30px)!important}
+  .grid,.product-grid,.benefit-grid,.range-list{grid-template-columns:1fr!important}
+  .buttons,.actions{flex-direction:column!important;align-items:stretch!important}
+  .buttons a,.actions a,.official-btn,.btn{width:100%!important;text-align:center!important}
+}
+@media (max-width:420px){
+  .logo{font-size:18px!important}
+  .logo small{display:none!important}
+  .phone,.call-btn{font-size:11px!important;padding:8px 9px!important}
+}
