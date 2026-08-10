@@ -155,3 +155,24 @@ a{color:inherit}
   .logo small{display:none!important}
   .phone,.call-btn{font-size:11px!important;padding:8px 9px!important}
 }
+
+/* Services section */
+.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.service-card{background:#fff;border:1px solid #e7e1dc;border-radius:18px;padding:24px;box-shadow:0 8px 24px rgba(0,0,0,.04);display:flex;flex-direction:column}
+.service-icon{font-size:30px;margin-bottom:12px}
+.service-card h3{margin:0 0 8px;font-size:18px}
+.service-card p{margin:0 0 18px;color:#666;line-height:1.6;font-size:14px}
+.service-card .full{margin-top:auto;text-align:center}
+.solar-service{border-color:#ead9a7}
+@media(max-width:900px){.services-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.services-grid{grid-template-columns:1fr}.service-card{padding:20px}}
+
+/* Final mobile header fix */
+@media(max-width:600px){
+  .nav-wrap{padding-left:12px!important;padding-right:12px!important;gap:8px!important}
+  .brand{min-width:0;max-width:52%;overflow:hidden}
+  .brand img{max-width:105px!important;height:auto}
+  .brand span{font-size:10px!important;white-space:nowrap}
+  .nav-call{font-size:11px!important;padding:9px 9px!important;white-space:nowrap!important}
+  .menu-toggle{flex:0 0 auto}
+}
