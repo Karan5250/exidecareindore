@@ -821,5 +821,226 @@
 
 <script src="assets/js/main.js"></script>
 
+  
+<!-- EXIDE INVERTER + BATTERY OFFER POPUP -->
+<style>
+#exide-combo-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  background: rgba(0,0,0,.65);
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+}
+
+#exide-combo-overlay * {
+  box-sizing: border-box;
+}
+
+.exide-combo-box {
+  position: relative;
+  width: 100%;
+  max-width: 390px;
+  max-height: 92vh;
+  overflow-y: auto;
+  background: #fff;
+  border: 2px solid #d5b56b;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 15px 45px #0004;
+}
+
+.exide-combo-head {
+  background: #c8102e;
+  color: #fff;
+  padding: 20px 12px;
+}
+
+.exide-combo-head h2 {
+  margin: 0;
+  font-size: 27px;
+}
+
+.exide-combo-head p {
+  margin: 6px 0 0;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.exide-combo-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #222;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.exide-combo-content {
+  padding: 20px;
+}
+
+.exide-combo-content img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+.exide-combo-tag {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 30px;
+  background: #f8e8c4;
+  color: #805300;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.exide-combo-content h3 {
+  color: #c8102e;
+  font-size: 25px;
+  margin: 15px 0 8px;
+}
+
+.exide-combo-content h4 {
+  font-size: 17px;
+  margin: 0 0 12px;
+  color: #292929;
+}
+
+.exide-combo-content .exide-combo-desc {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.exide-combo-whatsapp {
+  display: block;
+  background: #198754;
+  color: #fff !important;
+  padding: 14px 10px;
+  border-radius: 8px;
+  text-decoration: none !important;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.exide-combo-note {
+  display: block;
+  margin-top: 12px;
+  color: #777;
+  font-size: 11px;
+}
+
+.exide-combo-footer {
+  background: #f8e8c4;
+  color: #7d1823;
+  padding: 12px 6px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+@media(max-width:480px) {
+  .exide-combo-content {
+    padding: 16px;
+  }
+  .exide-combo-content img {
+    height: 125px;
+  }
+}
+</style>
+
+<div id="exide-combo-overlay" role="dialog"
+     aria-modal="true" aria-label="Inverter and battery combo offer">
+
+  <div class="exide-combo-box">
+
+    <button type="button" class="exide-combo-close"
+      aria-label="Close popup"
+      onclick="closeExideComboOffer()">&times;</button>
+
+    <div class="exide-combo-head">
+      <h2>EXIDE CARE</h2>
+      <p>AUTHORIZED DEALER · INDORE</p>
+    </div>
+
+    <div class="exide-combo-content">
+
+      <img src="assets/images/inverter-battery.jpg"
+        alt="Exide inverter battery"
+        onerror="this.style.display='none'">
+
+      <span class="exide-combo-tag">SPECIAL COMBO OFFER</span>
+
+      <h3>Inverter + Battery</h3>
+      <h4>Power Backup, Better Savings!</h4>
+
+      <p class="exide-combo-desc">
+        Explore special offers on Exide inverter and
+        battery combinations for your home.
+        Contact us for today's best combo price.
+      </p>
+
+      <a class="exide-combo-whatsapp"
+        href="https://wa.me/918817111115?text=Hi%20Exide%20Care%20Indore%2C%20I%20am%20interested%20in%20your%20Inverter%20%2B%20Battery%20Combo%20Offer.%20Please%20share%20available%20models%20and%20best%20prices."
+        target="_blank" rel="noopener noreferrer">
+        ENQUIRE ON WHATSAPP
+      </a>
+
+      <span class="exide-combo-note">
+        Ask us for available models and current offers.<br>
+        Terms &amp; conditions apply.
+      </span>
+
+    </div>
+
+    <div class="exide-combo-footer">
+      EXIDE CARE AUTHORIZED DEALER · INDORE
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  var popup = document.getElementById("exide-combo-overlay");
+
+  window.closeExideComboOffer = function () {
+    popup.style.display = "none";
+    document.body.style.overflow = "";
+  };
+
+  popup.addEventListener("click", function (event) {
+    if (event.target === popup) {
+      window.closeExideComboOffer();
+    }
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      window.closeExideComboOffer();
+    }
+  });
+
+  window.addEventListener("load", function () {
+    setTimeout(function () {
+      popup.style.display = "flex";
+      document.body.style.overflow = "hidden";
+    }, 800);
+  });
+})();
+</script>
+
 </body>
 </html>
