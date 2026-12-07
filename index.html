@@ -314,7 +314,6 @@
     </div>
   </section>
 
-
   <section class="exchange-wrap">
     <div class="exchange-box">
       <div style="max-width:680px;">
@@ -329,17 +328,13 @@
     </div>
   </section>
 
+<!-- STEP 1: GOOGLE REVIEWS SECTION -->
 <section class="exide-reviews-section">
   <div class="reviews-container">
-    <!-- Rating Badge -->
     <p class="reviews-badge">VERIFIED GOOGLE REVIEWS (4.9 ★)</p>
-    
-    <!-- Main Heading -->
     <h2 class="reviews-heading">Indore Customers Trust Karan Bhaiya &amp; Team</h2>
     
-    <!-- 3 Elevated Metallic Red-Gold Cards -->
     <div class="reviews-grid">
-      
       <!-- Card 1 -->
       <div class="red-metallic-gold-card">
         <div class="card-top-bar"></div>
@@ -363,25 +358,21 @@
         <p class="review-text">"Some people sell a product. Some people genuinely take ownership. Karan Bhaiya is the latter. Best inverter &amp; battery setup."</p>
         <p class="reviewer-name"><strong>Vinit Modi</strong> • Local Guide Indore</p>
       </div>
-
     </div>
   </div>
 </section>
 
 <style>
-  /* Clean White Section Background */
   .exide-reviews-section {
     background-color: #FFFFFF;
     padding: 60px 20px;
     font-family: inherit;
   }
-
   .reviews-container {
     max-width: 1150px;
     margin: 0 auto;
     text-align: center;
   }
-
   .reviews-badge {
     color: #E31E24;
     font-size: 13px;
@@ -389,44 +380,32 @@
     letter-spacing: 1.5px;
     margin-bottom: 10px;
   }
-
   .reviews-heading {
     color: #0F172A;
     font-size: 32px;
     font-weight: 800;
     margin-bottom: 42px;
   }
-
   .reviews-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 26px;
     text-align: left;
   }
-
-  /* Focused Red + Metallic Gold Elevated Card */
   .red-metallic-gold-card {
     position: relative;
     overflow: hidden;
     border-radius: 16px;
     padding: 30px 26px 26px;
     border: 3px solid transparent;
-    
-    /* Subtle warm ivory card fill + Exide Red & Metallic Gold gradient border */
     background-image: 
       linear-gradient(180deg, #FFFFFF 0%, #FFFDF7 100%), 
       linear-gradient(135deg, #E31E24 0%, #B87A14 28%, #FCE068 52%, #EBB42C 76%, #E31E24 100%);
     background-origin: border-box;
     background-clip: padding-box, border-box;
-    
-    /* 3D Elevated Shadow to lift cards off the white background */
-    box-shadow: 
-      0 14px 30px rgba(184, 122, 20, 0.16), 
-      0 6px 14px rgba(227, 30, 36, 0.10);
+    box-shadow: 0 14px 30px rgba(184, 122, 20, 0.16), 0 6px 14px rgba(227, 30, 36, 0.10);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
   }
-
-  /* Metallic Red-Gold Accent Strip at the Top of Each Card */
   .card-top-bar {
     position: absolute;
     top: 0;
@@ -435,23 +414,16 @@
     height: 5px;
     background: linear-gradient(90deg, #E31E24 0%, #B87A14 35%, #FCE068 65%, #E31E24 100%);
   }
-
-  /* Lift & Metallic Glow on Hover */
   .red-metallic-gold-card:hover {
     transform: translateY(-8px);
-    box-shadow: 
-      0 20px 38px rgba(184, 122, 20, 0.25), 
-      0 8px 20px rgba(227, 30, 36, 0.18);
+    box-shadow: 0 20px 38px rgba(184, 122, 20, 0.25), 0 8px 20px rgba(227, 30, 36, 0.18);
   }
-
   .red-metallic-gold-card .stars {
     color: #EBB42C;
-    text-shadow: 0 1px 1px rgba(184, 122, 20, 0.25);
     font-size: 19px;
     letter-spacing: 2px;
     margin-bottom: 14px;
   }
-
   .red-metallic-gold-card .review-text {
     color: #334155;
     font-size: 15px;
@@ -459,21 +431,16 @@
     margin-bottom: 20px;
     font-style: italic;
   }
-
   .red-metallic-gold-card .reviewer-name {
     color: #64748B;
     font-size: 14px;
     margin: 0;
   }
-
   .red-metallic-gold-card .reviewer-name strong {
     color: #0F172A;
   }
 </style>
-
-  </section>
-
-   <section id="showroom" class="section" style="padding-top:10px;">
+  <section id="showroom" class="section showroom-upgraded" style="padding: 60px 20px;">
     <div class="sec-head">
       <div class="sec-tag">100% Authentic Store</div>
       <h2>Visit Our Authorised Exide Care Showroom</h2>
@@ -521,8 +488,34 @@
       </div>
     </div>
   </section>
+  <style>
+  .showroom-upgraded {
+    background-color: #F8FAFC;
+    max-width: 100% !important;
+  }
+  .showroom-upgraded .gallery-card {
+    background: #FFFFFF;
+    border-radius: 16px;
+    border: 1px solid #E2E8F0;
+    border-bottom: 4px solid #EBB42C;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    overflow: hidden;
+  }
+  .showroom-upgraded .gallery-card:hover {
+    transform: translateY(-7px);
+    border-bottom-color: #E31E24;
+    box-shadow: 0 18px 35px rgba(15, 23, 42, 0.14);
+  }
+  .showroom-upgraded .gallery-card img {
+    transition: transform 0.4s ease;
+  }
+  .showroom-upgraded .gallery-card:hover img {
+    transform: scale(1.04);
+  }
+</style>
 
-  <section class="section" style="max-width:850px;padding-top:10px;">
+  <section id="faqs" class="section faq-upgraded" style="max-width:850px; padding: 60px 20px;">
     <div class="sec-head">
       <div class="sec-tag">FAQs</div>
       <h2>Frequently Asked Questions</h2>
@@ -544,6 +537,79 @@
       <p>Yes, if your car battery dies anywhere in Indore, call us at 88171 11115 and our technician will reach your location within 60 minutes for a quick jump-start or battery replacement.</p>
     </details>
   </section>
+  <style>
+  .faq-upgraded details {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-left: 4px solid #CBD5E1;
+    border-radius: 14px;
+    margin-bottom: 16px;
+    padding: 18px 22px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    transition: all 0.25s ease;
+  }
+
+  .faq-upgraded details:hover {
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+  }
+
+  /* Sawal khulne par Exide Red border aur light gold background */
+  .faq-upgraded details[open] {
+    border-color: #FDE68A;
+    border-left: 5px solid #E31E24;
+    background: linear-gradient(180deg, #FFFFFF 0%, #FFFDF7 100%);
+    box-shadow: 0 12px 26px rgba(184, 122, 20, 0.12);
+  }
+
+  .faq-upgraded summary {
+    list-style: none;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 16px;
+    color: #0F172A;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .faq-upgraded summary::-webkit-details-marker {
+    display: none;
+  }
+
+  /* Band rehne par Golden '+' icon */
+  .faq-upgraded summary::after {
+    content: "+";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background-color: #FEF3C7;
+    color: #B87A14;
+    font-size: 20px;
+    font-weight: 700;
+    transition: all 0.25s ease;
+  }
+
+  /* Khulne par Metallic Gold '-' icon */
+  .faq-upgraded details[open] summary::after {
+    content: "−";
+    background: linear-gradient(135deg, #B87A14 0%, #EBB42C 60%, #FCE068 100%);
+    color: #FFFFFF;
+  }
+
+  .faq-upgraded details p {
+    margin: 14px 0 0 0;
+    padding-top: 12px;
+    border-top: 1px solid #F1F5F9;
+    color: #475569;
+    font-size: 14.5px;
+    line-height: 1.65;
+  }
+</style>
 
   <footer>
     <div class="footer-grid">
