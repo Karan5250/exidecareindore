@@ -322,47 +322,55 @@
         <span style="background:rgba(255,255,255,0.2);padding:4px 12px;border-radius:99px;font-size:12px;font-weight:700;">BEST SCRAP VALUE IN INDORE</span>
         <h2>Old Battery Exchange = Instant Cash Discount!</h2>
         <p style="color:#fee2e2;font-size:15px;">Trade in your old or dead battery of any brand and get an <strong>instant discount of ₹200 to ₹2,500</strong> on a new Exide battery.</p>
-      </div>
-      <div style="display:flex;gap:12px;flex-wrap:wrap;">
-        <a href="https://wa.me/918817111115?text=Hi,%20I%20want%20to%20know%20exchange%20value%20for%20my%20old%20battery." target="_blank" class="btn-white">Check Exchange Value</a>
-        <a href="tel:+918817111115" class="btn-call" style="border-color:#fff;color:#fff;padding:13px 20px;">Call 88171 11115</a>
-      </div>
-    </div>
-  </section>
-
-<!-- STEP 1: GOOGLE REVIEWS SECTION -->
+     <!-- STEP 1: GOOGLE REVIEWS SECTION -->
 <section class="exide-reviews-section">
   <div class="reviews-container">
     <p class="reviews-badge">VERIFIED GOOGLE REVIEWS (4.9 ★)</p>
     <h2 class="reviews-heading">Indore Customers Trust Karan Bhaiya &amp; Team</h2>
     
-    <div class="reviews-grid">
-      <!-- Card 1 -->
-      <div class="red-metallic-gold-card">
-        <div class="card-top-bar"></div>
-        <div class="stars">★★★★★</div>
-        <p class="review-text">"My Car battery was replaced within 60 min post my call to Karan Ji who got the work done at my doorstep. Fast and reliable service!"</p>
-        <p class="reviewer-name"><strong>Priyesh Yadav</strong> • Local Guide Indore</p>
+    <!-- Slider Wrapper with Left/Right Buttons -->
+    <div class="reviews-slider-wrapper">
+      <button class="slider-btn prev-btn" onclick="scrollReviews(-1)" aria-label="Previous Review">&#10094;</button>
+      
+      <div class="reviews-grid" id="reviewsTrack">
+        <!-- Card 1 -->
+        <div class="red-metallic-gold-card">
+          <div class="card-top-bar"></div>
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"My Car battery was replaced within 60 min post my call to Karan Ji who got the work done at my doorstep. Fast and reliable service!"</p>
+          <p class="reviewer-name"><strong>Priyesh Yadav</strong> • Local Guide Indore</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="red-metallic-gold-card">
+          <div class="card-top-bar"></div>
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"My car battery died at Rajwada square. Karan bhai came over and helped me jump-start immediately. Truly lifesaver service in Indore."</p>
+          <p class="reviewer-name"><strong>Susmeet Jain</strong> • Local Guide Indore</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="red-metallic-gold-card">
+          <div class="card-top-bar"></div>
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Some people sell a product. Some people genuinely take ownership. Karan Bhaiya is the latter. Best inverter &amp; battery setup."</p>
+          <p class="reviewer-name"><strong>Vinit Modi</strong> • Local Guide Indore</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="red-metallic-gold-card">
+          <div class="card-top-bar"></div>
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Genuine Exide battery at best price in Indore with instant old battery exchange discount and digital warranty registration."</p>
+          <p class="reviewer-name"><strong>Rahul Sharma</strong> • Indore</p>
+        </div>
       </div>
 
-      <!-- Card 2 -->
-      <div class="red-metallic-gold-card">
-        <div class="card-top-bar"></div>
-        <div class="stars">★★★★★</div>
-        <p class="review-text">"My car battery died at Rajwada square. Karan bhai came over and helped me jump-start immediately. Truly lifesaver service in Indore."</p>
-        <p class="reviewer-name"><strong>Susmeet Jain</strong> • Local Guide Indore</p>
-      </div>
-
-      <!-- Card 3 -->
-      <div class="red-metallic-gold-card">
-        <div class="card-top-bar"></div>
-        <div class="stars">★★★★★</div>
-        <p class="review-text">"Some people sell a product. Some people genuinely take ownership. Karan Bhaiya is the latter. Best inverter &amp; battery setup."</p>
-        <p class="reviewer-name"><strong>Vinit Modi</strong> • Local Guide Indore</p>
-      </div>
+      <button class="slider-btn next-btn" onclick="scrollReviews(1)" aria-label="Next Review">&#10095;</button>
     </div>
-            <!-- Google Review CTA Button Start -->
-    <div style="text-align: center; margin-top: 24px; margin-bottom: -25px;">
+
+    <!-- Google Review CTA Button Start -->
+    <div style="text-align: center; margin-top: 26px;">
       <p style="font-size: 15px; color: #4b5563; margin-bottom: 10px;">
         Happy with our service? Share your experience on Google!
       </p>
@@ -380,7 +388,7 @@
 <style>
   .exide-reviews-section {
     background-color: #FFFFFF;
-    padding: 60px 20px;
+    padding: 50px 20px 25px;
     font-family: inherit;
   }
   .reviews-container {
@@ -393,32 +401,47 @@
     font-size: 13px;
     font-weight: 700;
     letter-spacing: 1.5px;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
   }
   .reviews-heading {
     color: #0F172A;
     font-size: 32px;
     font-weight: 800;
-    margin-bottom: 42px;
+    margin-bottom: 32px;
+  }
+  .reviews-slider-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
   }
   .reviews-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 26px;
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    padding: 12px 6px 20px;
     text-align: left;
+    scrollbar-width: none;
+  }
+  .reviews-grid::-webkit-scrollbar {
+    display: none;
   }
   .red-metallic-gold-card {
+    flex: 0 0 calc(33.333% - 16px);
+    min-width: 290px;
+    scroll-snap-align: start;
     position: relative;
     overflow: hidden;
     border-radius: 16px;
-    padding: 30px 26px 26px;
+    padding: 28px 24px 24px;
     border: 3px solid transparent;
     background-image: 
       linear-gradient(180deg, #FFFFFF 0%, #FFFDF7 100%), 
       linear-gradient(135deg, #E31E24 0%, #B87A14 28%, #FCE068 52%, #EBB42C 76%, #E31E24 100%);
     background-origin: border-box;
     background-clip: padding-box, border-box;
-    box-shadow: 0 14px 30px rgba(184, 122, 20, 0.16), 0 6px 14px rgba(227, 30, 36, 0.10);
+    box-shadow: 0 10px 24px rgba(184, 122, 20, 0.14), 0 4px 10px rgba(227, 30, 36, 0.08);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
   }
   .card-top-bar {
@@ -430,20 +453,20 @@
     background: linear-gradient(90deg, #E31E24 0%, #B87A14 35%, #FCE068 65%, #E31E24 100%);
   }
   .red-metallic-gold-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 20px 38px rgba(184, 122, 20, 0.25), 0 8px 20px rgba(227, 30, 36, 0.18);
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(184, 122, 20, 0.22), 0 6px 16px rgba(227, 30, 36, 0.15);
   }
   .red-metallic-gold-card .stars {
     color: #EBB42C;
     font-size: 19px;
     letter-spacing: 2px;
-    margin-bottom: 14px;
+    margin-bottom: 12px;
   }
   .red-metallic-gold-card .review-text {
     color: #334155;
     font-size: 15px;
-    line-height: 1.65;
-    margin-bottom: 20px;
+    line-height: 1.6;
+    margin-bottom: 18px;
     font-style: italic;
   }
   .red-metallic-gold-card .reviewer-name {
@@ -454,14 +477,48 @@
   .red-metallic-gold-card .reviewer-name strong {
     color: #0F172A;
   }
+  .slider-btn {
+    background-color: #ffffff;
+    color: #E31E24;
+    border: 2px solid #E31E24;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    z-index: 10;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+  }
+  .slider-btn:hover {
+    background-color: #E31E24;
+    color: #ffffff;
+  }
+  .prev-btn {
+    margin-right: 10px;
+  }
+  .next-btn {
+    margin-left: 10px;
+  }
+  @media (max-width: 768px) {
+    .red-metallic-gold-card {
+      flex: 0 0 85%;
+    }
+    .slider-btn {
+      display: none;
+    }
+  }
 </style>
-  <section id="showroom" class="section showroom-upgraded" style="padding: 60px 20px;">
-    <div class="sec-head">
-      <div class="sec-tag">100% Authentic Store</div>
-      <h2>Visit Our Authorised Exide Care Showroom</h2>
-      <p style="color:#64748b; font-size:14px; margin-top:8px;">YG Power Traders &bull; 29, Netaji Subhash Marg, Rambag Square, Indore</p>
-    </div>
 
+<script>
+  function scrollReviews(direction) {
+    const track = document.getElementById('reviewsTrack');
+    const scrollAmount = 340;
+    track.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
+  }
+</script>
     <div class="grid-3">
       <div class="gallery-card">
         <div style="position:relative; height:240px; background:linear-gradient(135deg,#0f172a,#1e293b); border-radius:12px 12px 0 0; overflow:hidden; display:flex; flex-direction:column; align-items:center; justify-content:center; color:#fff; text-align:center; padding:20px;">
